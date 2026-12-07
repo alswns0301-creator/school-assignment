@@ -60,9 +60,9 @@ FitPlan은 선택한 요일에 따라 운동일 또는 휴식일 화면을 보�
 
 **휴식일 화면 — 화요일 선택, API 연결됨**
 
-![FitPlan 휴식일 화면](screenshots/fitplan-rest.png)
+![FitPlan 휴식일 화면](./fitplan-rest.png)
 
-[휴식일 캡처 파일 열기](screenshots/fitplan-rest.png)
+[휴식일 캡처 파일 열기](./fitplan-rest.png)
 
 ## 5. 실행 방법과 재현 절차
 
